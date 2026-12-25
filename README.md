@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz O 302](previewimage.png)
 
+## History
+
+The O 302 entered production in the spring of 1965, succeeding the O 321 H. At the time, one family of buses could still cover a remarkable variety of work. Operators could order a complete Mercedes-Benz bus or buy a chassis for a local coachbuilder. Different seating layouts and door arrangements suited town services, interurban routes and holiday tours.
+
+The **1974 FIFA World Cup** gave the O 302 an unusually public assignment. Each of the sixteen national teams received a coach in its own colours for the tournament in West Germany. The players travelled with air conditioning, stereo sound and refreshments on board. Even the two German teams had their own distinctive buses, marked *BR Deutschland* and *DDR*.
+
+Over the course of eleven years more than 32,000 examples were sold. The O 302 spanned the transition from the all-purpose passenger bus to increasingly specialised city buses and touring coaches.
+
 ## Installation
 
 1. [Download 900000302.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O302/raw/refs/heads/main/production/900000302.zip).
