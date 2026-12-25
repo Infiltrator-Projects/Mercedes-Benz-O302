@@ -1,0 +1,37 @@
+{
+  "pack": "O302",
+  "id": "900000302",
+  "repo": "Mercedes-Benz-O302",
+  "vehicles": {
+    "bm302_o302_bus": {
+      "name": "Mercedes-Benz O 302 (302) - Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 302 (302) - Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 86",
+        "$RESOURCE_CAPACITY 44",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 9.9",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1969 1974",
+        "$COUNTRY 39005"
+      ],
+      "count": 1,
+      "speed": 86.0,
+      "siren": false,
+      "paint": [
+        0
+      ]
+    }
+  },
+  "tags": [
+    "0"
+  ],
+  "title": "Mercedes-Benz O 302",
+  "note": "A rounded touring body with a divided panoramic windscreen, curved roof shoulders, a chrome belt, arrow-shaped side flashes, rectangular headlamp surrounds and a rear engine grille. The coach has two narrow passenger doors and underfloor luggage panels.",
+  "gears": 5,
+  "rpm": 22
+}
