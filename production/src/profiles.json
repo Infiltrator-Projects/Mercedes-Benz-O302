@@ -1,0 +1,33 @@
+{
+  "kind": "bus",
+  "map": {
+    "bm302_o302_bus": "o302"
+  },
+  "profiles": {
+    "o302": {
+      "side": [
+        100,
+        90,
+        24,
+        84,
+        25,
+        64,
+        31,
+        54,
+        41,
+        53,
+        201,
+        53,
+        211,
+        55,
+        216,
+        70,
+        217,
+        86
+      ],
+      "references": [
+        "https://www.cgtrader.com/3d-models/vehicle/bus/mercedes-benz-o302"
+      ]
+    }
+  }
+}

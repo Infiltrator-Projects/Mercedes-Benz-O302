@@ -14,8 +14,8 @@ Over the course of eleven years more than 32,000 examples were sold. The O 302 s
 
 ## Installation
 
-1. [Download 900000302.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O302/raw/refs/heads/main/production/900000302.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000302.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O302/raw/refs/heads/main/production/900000302.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000302/workshopconfig.ini`.
 
 ## Vehicles
